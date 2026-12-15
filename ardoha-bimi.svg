@@ -1,81 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg"
-     version="1.2"
-     baseProfile="tiny-ps"
-     width="512" height="512"
-     viewBox="0 0 512 512">
-  <title>Ardoha Digital Marketing</title>
-  <desc>Stylized gold letter A with a sweeping curved crossbar.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid meet" xml:space="preserve"><title>Ardoha Digital Marketing</title>
+  
+  
 
-  <!-- Main A silhouette -->
-  <path fill="#B87922" d="
-    M 72,385
-    L 239,105
-    Q 248,89 260,105
-    L 445,385
-    L 335,385
-    L 257,246
-    L 174,385
-    Z"/>
+  
+  <path fill="#B87922" d="     M 72,385     L 239,105     Q 248,89 260,105     L 445,385     L 335,385     L 257,246     L 174,385     Z"/>
 
-  <!-- Inner opening of the A -->
-  <path fill="#FFFFFF" d="
-    M 212,287
-    L 258,207
-    L 304,287
-    Z"/>
+  
+  <path fill="#FFFFFF" d="     M 212,287     L 258,207     L 304,287     Z"/>
 
-  <!-- Left/front face -->
-  <path fill="#E8B95C" d="
-    M 88,370
-    L 246,115
-    L 257,207
-    L 174,370
-    Z"/>
+  
+  <path fill="#E8B95C" d="     M 88,370     L 246,115     L 257,207     L 174,370     Z"/>
 
-  <!-- Right leg face -->
-  <path fill="#D99A38" d="
-    M 260,116
-    L 429,370
-    L 344,370
-    L 257,207
-    Z"/>
+  
+  <path fill="#D99A38" d="     M 260,116     L 429,370     L 344,370     L 257,207     Z"/>
 
-  <!-- Subtle highlight on the left edge -->
-  <path fill="#F7D995" d="
-    M 88,370
-    L 246,115
-    L 239,151
-    L 119,350
-    Z"/>
+  
+  <path fill="#F7D995" d="     M 88,370     L 246,115     L 239,151     L 119,350     Z"/>
 
-  <!-- Sweeping crossbar / flourish -->
-  <path fill="#A9651B" d="
-    M 79,361
-    C 159,314 236,275 319,247
-    C 381,226 425,226 447,246
-    C 463,260 456,284 439,299
-    C 450,277 444,262 427,255
-    C 399,243 359,253 323,265
-    C 238,293 157,336 93,377
-    Z"/>
+  
+  <path fill="#A9651B" d="     M 79,361     C 159,314 236,275 319,247     C 381,226 425,226 447,246     C 463,260 456,284 439,299     C 450,277 444,262 427,255     C 399,243 359,253 323,265     C 238,293 157,336 93,377     Z"/>
 
-  <path fill="#F2C66F" d="
-    M 79,361
-    C 159,314 236,275 319,247
-    C 381,226 425,226 447,246
-    C 456,254 458,265 454,276
-    C 446,261 432,255 414,254
-    C 381,251 349,262 320,272
-    C 234,302 153,345 93,377
-    Z"/>
+  <path fill="#F2C66F" d="     M 79,361     C 159,314 236,275 319,247     C 381,226 425,226 447,246     C 456,254 458,265 454,276     C 446,261 432,255 414,254     C 381,251 349,262 320,272     C 234,302 153,345 93,377     Z"/>
 
-  <!-- Warm gold accent along the upper sweep -->
-  <path fill="#FFF0C2" d="
-    M 91,355
-    C 170,311 245,275 322,250
-    C 375,233 414,231 436,241
-    C 405,235 367,244 324,258
-    C 242,285 164,324 91,365
-    Z"/>
+  
+  <path fill="#FFF0C2" d="     M 91,355     C 170,311 245,275 322,250     C 375,233 414,231 436,241     C 405,235 367,244 324,258     C 242,285 164,324 91,365     Z"/>
 </svg>
